@@ -1,0 +1,336 @@
+[
+ {
+  "text": "Rs.499.00 debited from A/c XX1234 on 06-Jul-26 to NETFLIX. Avl Bal Rs.42,501.00 -SBI",
+  "status": "ok",
+  "amount": 499.0,
+  "direction": "debit",
+  "date": "2026-07-06",
+  "merchant": "Netflix",
+  "counterparty_type": "merchant",
+  "account": "XX1234",
+  "currency": "INR"
+ },
+ {
+  "text": "Rs.250.00 debited from A/c XX1234 on 06-Jul-26 to SWIGGY. Avl Bal Rs.42,251.00 -SBI",
+  "status": "ok",
+  "amount": 250.0,
+  "direction": "debit",
+  "date": "2026-07-06",
+  "merchant": "Swiggy"
+ },
+ {
+  "text": "Rs.1,299.00 spent on HDFC Bank Card XX5678 at AMAZON on 06-Jul-26. Avl Limit Rs.48,701.00",
+  "status": "ok",
+  "amount": 1299.0,
+  "direction": "debit",
+  "date": "2026-07-06",
+  "merchant": "Amazon",
+  "payment_method": "card",
+  "account": "XX5678"
+ },
+ {
+  "text": "Rs.899.00 debited via UPI to BIGBASKET on 06-Jul-26. UPI Ref No 123456789012 -ICICI Bank",
+  "status": "ok",
+  "amount": 899.0,
+  "direction": "debit",
+  "merchant": "BigBasket",
+  "payment_method": "upi",
+  "reference_id": "123456789012"
+ },
+ {
+  "text": "Rs.180.00 paid to OLA via Paytm UPI on 06-Jul-26. Ref No 987654321",
+  "status": "ok",
+  "amount": 180.0,
+  "direction": "debit",
+  "merchant": "Ola",
+  "payment_method": "upi",
+  "reference_id": "987654321"
+ },
+ {
+  "text": "Rs.650.00 debited from A/c XX1234 on 06-Jul-26 towards ELECTRICITY BILL payment. Avl Bal Rs.41,601.00 -SBI",
+  "status": "ok",
+  "amount": 650.0,
+  "direction": "debit",
+  "merchant": "Electricity Bill"
+ },
+ {
+  "text": "Dear UPI user A/C X1234 debited by 250.0 on date 05Dec26 trf to SWIGGY Refno 634512345678. If not u? call 1800111109. -SBI",
+  "status": "ok",
+  "amount": 250.0,
+  "direction": "debit",
+  "date": "2026-12-05",
+  "merchant": "Swiggy",
+  "reference_id": "634512345678",
+  "account": "XX1234",
+  "payment_method": "upi"
+ },
+ {
+  "text": "Dear SBI UPI User, ur A/cX5678 credited by Rs500 on 04Dec26 by (Ref no 634598765432)",
+  "status": "ok",
+  "amount": 500.0,
+  "direction": "credit",
+  "date": "2026-12-04",
+  "reference_id": "634598765432",
+  "account": "XX5678",
+  "merchant": null
+ },
+ {
+  "text": "Your A/C XXXXX123456 Debited INR 2,000.00 on 03/12/26 -Transferred to Mr. RAMESH KUMAR. Avl Balance INR 18,500.00-SBI",
+  "status": "ok",
+  "amount": 2000.0,
+  "direction": "debit",
+  "date": "2026-12-03",
+  "counterparty_type": "person",
+  "account": "XX3456",
+  "merchant": "Ramesh Kumar"
+ },
+ {
+  "text": "Dear Customer, Rs.10000 withdrawn at SBI ATM S1AW000123 from A/cX1234 on 02Dec26 Txn# 1234567. Avl Bal Rs 25000.",
+  "status": "ok",
+  "amount": 10000.0,
+  "direction": "debit",
+  "merchant": "ATM Withdrawal",
+  "counterparty_type": "bank",
+  "payment_method": "atm"
+ },
+ {
+  "text": "Sent Rs.349.00 From HDFC Bank A/C *1234 To ZOMATO On 01/12/26 Ref 634411112222 Not You? Call 18002586161/SMS BLOCK UPI to 7308080808",
+  "status": "ok",
+  "amount": 349.0,
+  "direction": "debit",
+  "date": "2026-12-01",
+  "merchant": "Zomato",
+  "reference_id": "634411112222",
+  "account": "XX1234"
+ },
+ {
+  "text": "Credit Alert! Rs.1500.00 credited to HDFC Bank A/c XX1234 on 30-11-26 from VPA priya.sharma@okaxis (UPI 634422223333)",
+  "status": "ok",
+  "amount": 1500.0,
+  "direction": "credit",
+  "date": "2026-11-30",
+  "counterparty_type": "person",
+  "payment_method": "upi",
+  "merchant": "Priya Sharma"
+ },
+ {
+  "text": "Spent Rs.2450 On HDFC Bank Card 5678 At DECATHLON SPORTS INDIA On 2026-11-29:18:42:10.Not You? To Block+Reissue Call 18002586161",
+  "status": "ok",
+  "amount": 2450.0,
+  "direction": "debit",
+  "date": "2026-11-29",
+  "merchant": "Decathlon",
+  "payment_method": "card",
+  "account": "XX5678"
+ },
+ {
+  "text": "Update! INR 5,000.00 deposited in HDFC Bank A/c XX1234 on 28-NOV-26 for NEFT Cr-ACME TECHNOLOGIES PVT LTD-SALARY NOV.Avl bal INR 1,05,000.00",
+  "status": "ok",
+  "amount": 5000.0,
+  "direction": "credit",
+  "merchant": "Salary",
+  "counterparty_type": "bank"
+ },
+ {
+  "text": "Amt Sent Rs.120.00 From HDFC Bank A/C *1234 To RAPIDO On 27-11 Ref 634433334444 Not You? Call 18002586161",
+  "status": "ok",
+  "amount": 120.0,
+  "direction": "debit",
+  "merchant": "Rapido",
+  "date": "2026-11-27"
+ },
+ {
+  "text": "ICICI Bank Acct XX123 debited for Rs 1,499.00 on 26-Nov-26; MYNTRA credited. UPI:634455556666. Call 18002662 for dispute. SMS BLOCK 123 to 9215676766.",
+  "status": "ok",
+  "amount": 1499.0,
+  "direction": "debit",
+  "date": "2026-11-26",
+  "merchant": "Myntra",
+  "account": "XX123"
+ },
+ {
+  "text": "INR 3,250.00 spent using ICICI Bank Card XX9012 on 25-Nov-26 on IRCTC. Avl Limit: INR 96,750.00. If not you, call 1800 2662/SMS BLOCK 9012 to 9215676766",
+  "status": "ok",
+  "amount": 3250.0,
+  "direction": "debit",
+  "merchant": "IRCTC",
+  "payment_method": "card",
+  "account": "XX9012",
+  "date": "2026-11-25"
+ },
+ {
+  "text": "Dear Customer, Acct XX123 is credited with Rs 799.00 on 24-Nov-26 from AMAZON. UPI:634466667777-ICICI Bank.",
+  "status": "ok",
+  "amount": 799.0,
+  "direction": "credit",
+  "merchant": "Amazon"
+ },
+ {
+  "text": "INR 560.00 debited A/c no. XX4321 23-11-2026 19:22:10 UPI/P2M/634477778888/ZEPTO MARKETPLACE Not you? SMS BLOCKUPI Cust ID to 919951860002 Axis Bank",
+  "status": "ok",
+  "amount": 560.0,
+  "direction": "debit",
+  "date": "2026-11-23",
+  "merchant": "Zepto",
+  "account": "XX4321"
+ },
+ {
+  "text": "Spent INR 1,200.00 Axis Bank Card no. XX8765 22-11-26 14:05:33 IST UBER INDIA Avl Limit: INR 45,000.00 Not you? SMS BLOCK 8765 to 919951860002",
+  "status": "ok",
+  "amount": 1200.0,
+  "direction": "debit",
+  "date": "2026-11-22",
+  "payment_method": "card",
+  "account": "XX8765",
+  "merchant": "Uber"
+ },
+ {
+  "text": "INR 300.00 debited A/c no. XX4321 21-11-2026 08:10:02 UPI/P2A/634488889999/SURESH B Not you? SMS BLOCKUPI Cust ID to 919951860002 Axis Bank",
+  "status": "ok",
+  "amount": 300.0,
+  "direction": "debit",
+  "counterparty_type": "person",
+  "merchant": "Suresh B"
+ },
+ {
+  "text": "Sent Rs.199.00 from Kotak Bank AC X6789 to spotify@ybl on 20-11-26.UPI Ref 634499990000. Not you, https://kotak.com/fraud",
+  "status": "ok",
+  "amount": 199.0,
+  "direction": "debit",
+  "merchant": "Spotify",
+  "reference_id": "634499990000",
+  "account": "XX6789"
+ },
+ {
+  "text": "Received Rs.2500.00 in your Kotak Bank AC X6789 from 9876543210@ybl on 19-11-26.UPI Ref:634400001111.",
+  "status": "ok",
+  "amount": 2500.0,
+  "direction": "credit",
+  "counterparty_type": "person"
+ },
+ {
+  "text": "Rs.89.00 debited from Kotak Bank AC X6789 to paytmqr2810050501@paytm on 18-11-26. UPI Ref 634411110000",
+  "status": "ok",
+  "amount": 89.0,
+  "direction": "debit",
+  "merchant": "Paytm",
+  "counterparty_type": "gateway"
+ },
+ {
+  "text": "Paid Rs.45 to Chai Point Cafe using PhonePe on 17 Nov 2026. UPI Ref No: 634422220000",
+  "status": "ok",
+  "amount": 45.0,
+  "direction": "debit",
+  "date": "2026-11-17",
+  "counterparty_type": "merchant",
+  "merchant": "Chai Point Cafe"
+ },
+ {
+  "text": "You paid ₹1,050.00 to Apollo Pharmacy on 16 Nov 2026 via Google Pay. UPI transaction ID: 634433330000",
+  "status": "ok",
+  "amount": 1050.0,
+  "direction": "debit",
+  "merchant": "Apollo",
+  "reference_id": "634433330000"
+ },
+ {
+  "text": "Rs.299 paid to RAZORPAY*SWIGGY via Paytm UPI on 15-11-26. Ref 634444440000",
+  "status": "ok",
+  "amount": 299.0,
+  "direction": "debit",
+  "merchant": "Swiggy"
+ },
+ {
+  "text": "Your Airtel prepaid recharge of Rs 299 is successful. Rs 299 debited from A/c XX1234 on 14-11-26.",
+  "status": "ok",
+  "amount": 299.0,
+  "direction": "debit",
+  "merchant": "Airtel"
+ },
+ {
+  "text": "Refund of Rs.1,299.00 from AMAZON has been credited to your HDFC Bank Card XX5678 on 13-11-26",
+  "status": "ok",
+  "amount": 1299.0,
+  "direction": "credit",
+  "merchant": "Amazon"
+ },
+ {
+  "text": "Rs.50.00 cashback credited to your Paytm wallet on 12-11-26",
+  "status": "ok",
+  "amount": 50.0,
+  "direction": "credit",
+  "payment_method": "wallet"
+ },
+ {
+  "text": "Rs.649.00 debited from A/c XX1234 on 11-11-26 towards NACH/ACH mandate for HDFC LIFE. Avl Bal Rs.30,000.00",
+  "status": "ok",
+  "amount": 649.0,
+  "direction": "debit",
+  "payment_method": "autopay"
+ },
+ {
+  "text": "Rs.150 debited from A/c XX1234 for UBER via UPI. Ref 634455550000",
+  "status": "ok",
+  "amount": 150.0,
+  "direction": "debit",
+  "merchant": "Uber",
+  "date_source": "received"
+ },
+ {
+  "text": "ICICI Bank Acct XX123 debited for Rs 640.00 on 02-Dec-26; SHARMA GENERAL STORES credited. UPI:634400002222. Call 18002662 for dispute.",
+  "status": "ok",
+  "amount": 640.0,
+  "direction": "debit",
+  "merchant": "Sharma General Stores",
+  "counterparty_type": "merchant"
+ },
+ {
+  "text": "Spent INR 780.00 Axis Bank Card no. XX8765 01-12-26 20:15:10 IST TOIT BREWPUB Avl Limit: INR 44,220.00 Not you? SMS BLOCK 8765 to 919951860002",
+  "status": "ok",
+  "amount": 780.0,
+  "direction": "debit",
+  "merchant": "Toit Brewpub",
+  "counterparty_type": "merchant",
+  "payment_method": "card"
+ },
+ {
+  "text": "INR 1,150.00 spent using ICICI Bank Card XX9012 on 30-Nov-26 on MEGHANA FOODS. Avl Limit: INR 95,600.00.",
+  "status": "ok",
+  "amount": 1150.0,
+  "direction": "debit",
+  "merchant": "Meghana Foods",
+  "counterparty_type": "merchant"
+ },
+ {
+  "text": "123456 is your OTP for txn of Rs.1,299.00 at AMAZON on HDFC Bank card XX5678. Valid for 3 mins. Do not share.",
+  "status": "not_transaction"
+ },
+ {
+  "text": "Txn of Rs.2,000.00 on your card XX5678 at FLIPKART has been declined due to insufficient balance.",
+  "status": "not_transaction"
+ },
+ {
+  "text": "Rs.499 will be debited from your A/c XX1234 on 10-12-26 towards NETFLIX mandate. To cancel, visit upi app.",
+  "status": "not_transaction"
+ },
+ {
+  "text": "RAHUL has requested money of Rs.500 from you on Google Pay. Pay now or decline.",
+  "status": "not_transaction"
+ },
+ {
+  "text": "Your credit card statement is generated. Total due Rs.12,345.00. Min amt due Rs.620.00, due on 20-12-26.",
+  "status": "not_transaction"
+ },
+ {
+  "text": "Get pre-approved personal loan up to Rs.5,00,000 at 10.5%! Apply now: bit.ly/xyz",
+  "status": "not_transaction"
+ },
+ {
+  "text": "UPI transaction of Rs.300 to ZOMATO failed. Amount if debited will be refunded in 48 hrs.",
+  "status": "not_transaction"
+ },
+ {
+  "text": "Hi! Your Swiggy order is out for delivery. Track: swig.gy/abc",
+  "status": "not_transaction"
+ }
+]

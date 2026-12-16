@@ -1,0 +1,12 @@
+{
+  "Simulator Target Bundle": "com.yahesh.financeApp",
+  "aps": {
+    "alert": {
+      "title": "SBI Bank",
+      "body": "Rs.499.00 debited from A/c XX1234 on 06-Jul-26 to NETFLIX. Avl Bal Rs.42,501.00 -SBI"
+    },
+    "sound": "default"
+  },
+  "type": "sms_import",
+  "sms_body": "Rs.499.00 debited from A/c XX1234 on 06-Jul-26 to NETFLIX. Avl Bal Rs.42,501.00 -SBI"
+}

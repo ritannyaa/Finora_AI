@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306825902045",
+    "project_id": "ai-finance-assistant-981ec",
+    "storage_bucket": "ai-finance-assistant-981ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306825902045:android:90fb199c3c8c4fa3b8e834",
+        "android_client_info": {
+          "package_name": "com.yahesh.financeApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuQkiAh_miJQ6CbgQTEd1LSaX7YBjtvkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

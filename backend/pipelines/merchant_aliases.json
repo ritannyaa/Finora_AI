@@ -1,0 +1,1519 @@
+[
+ {
+  "key": "swiggy",
+  "name": "Swiggy",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "swiggy",
+   "bundl technologies"
+  ]
+ },
+ {
+  "key": "zomato",
+  "name": "Zomato",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "zomato",
+   "zomato ltd",
+   "zomato online"
+  ]
+ },
+ {
+  "key": "eatsure",
+  "name": "EatSure",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "eatsure",
+   "rebel foods",
+   "faasos",
+   "behrouz",
+   "ovenstory"
+  ]
+ },
+ {
+  "key": "dominos",
+  "name": "Domino's",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "dominos",
+   "domino s",
+   "jubilant foodworks"
+  ]
+ },
+ {
+  "key": "mcdonalds",
+  "name": "McDonald's",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "mcdonalds",
+   "mcdonald s",
+   "hardcastle restaurants",
+   "connaught plaza restaurants"
+  ]
+ },
+ {
+  "key": "kfc",
+  "name": "KFC",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "kfc"
+  ]
+ },
+ {
+  "key": "pizzahut",
+  "name": "Pizza Hut",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "pizza hut",
+   "pizzahut"
+  ]
+ },
+ {
+  "key": "burgerking",
+  "name": "Burger King",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "burger king",
+   "burgerking"
+  ]
+ },
+ {
+  "key": "subway",
+  "name": "Subway",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "subway"
+  ]
+ },
+ {
+  "key": "starbucks",
+  "name": "Starbucks",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "starbucks",
+   "tata starbucks"
+  ]
+ },
+ {
+  "key": "ccd",
+  "name": "Cafe Coffee Day",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "cafe coffee day",
+   "coffee day"
+  ]
+ },
+ {
+  "key": "chaayos",
+  "name": "Chaayos",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "chaayos"
+  ]
+ },
+ {
+  "key": "haldirams",
+  "name": "Haldiram's",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "haldiram",
+   "haldirams"
+  ]
+ },
+ {
+  "key": "barbequenation",
+  "name": "Barbeque Nation",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "barbeque nation",
+   "barbeque nation hospitality"
+  ]
+ },
+ {
+  "key": "box8",
+  "name": "Box8",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "box8"
+  ]
+ },
+ {
+  "key": "dunkin",
+  "name": "Dunkin'",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "dunkin"
+  ]
+ },
+ {
+  "key": "thirdwave",
+  "name": "Third Wave Coffee",
+  "type": "merchant",
+  "category": "food",
+  "patterns": [
+   "third wave coffee"
+  ]
+ },
+ {
+  "key": "swiggyinstamart",
+  "name": "Swiggy Instamart",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "swiggy instamart",
+   "instamart"
+  ]
+ },
+ {
+  "key": "bigbasket",
+  "name": "BigBasket",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "bigbasket",
+   "big basket",
+   "supermarket grocery supplies",
+   "innovative retail concepts"
+  ]
+ },
+ {
+  "key": "blinkit",
+  "name": "Blinkit",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "blinkit",
+   "grofers"
+  ]
+ },
+ {
+  "key": "zepto",
+  "name": "Zepto",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "zepto",
+   "kiranakart"
+  ]
+ },
+ {
+  "key": "dmart",
+  "name": "DMart",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "dmart",
+   "d mart",
+   "avenue supermarts"
+  ]
+ },
+ {
+  "key": "jiomart",
+  "name": "JioMart",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "jiomart",
+   "jio mart"
+  ]
+ },
+ {
+  "key": "reliancefresh",
+  "name": "Reliance Fresh",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "reliance fresh",
+   "reliance smart",
+   "smart bazaar",
+   "reliance retail"
+  ]
+ },
+ {
+  "key": "bigbazaar",
+  "name": "Big Bazaar",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "big bazaar",
+   "bigbazaar"
+  ]
+ },
+ {
+  "key": "moresupermarket",
+  "name": "More Supermarket",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "more supermarket",
+   "more retail",
+   "more megastore"
+  ]
+ },
+ {
+  "key": "naturesbasket",
+  "name": "Nature's Basket",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "natures basket",
+   "nature s basket"
+  ]
+ },
+ {
+  "key": "spencers",
+  "name": "Spencer's",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "spencers",
+   "spencer s retail"
+  ]
+ },
+ {
+  "key": "ratnadeep",
+  "name": "Ratnadeep",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "ratnadeep"
+  ]
+ },
+ {
+  "key": "dunzo",
+  "name": "Dunzo",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "dunzo"
+  ]
+ },
+ {
+  "key": "licious",
+  "name": "Licious",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "licious",
+   "delightful gourmet"
+  ]
+ },
+ {
+  "key": "freshtohome",
+  "name": "FreshToHome",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "freshtohome",
+   "fresh to home"
+  ]
+ },
+ {
+  "key": "countrydelight",
+  "name": "Country Delight",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "country delight"
+  ]
+ },
+ {
+  "key": "milkbasket",
+  "name": "Milkbasket",
+  "type": "merchant",
+  "category": "groceries",
+  "patterns": [
+   "milkbasket"
+  ]
+ },
+ {
+  "key": "amazon",
+  "name": "Amazon",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "amazon",
+   "amzn",
+   "amazon pay",
+   "amazon india",
+   "amazon in",
+   "amazon seller services",
+   "amazonpay",
+   "amzn mktp"
+  ]
+ },
+ {
+  "key": "flipkart",
+  "name": "Flipkart",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "flipkart",
+   "flipkart internet",
+   "fkrt"
+  ]
+ },
+ {
+  "key": "myntra",
+  "name": "Myntra",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "myntra",
+   "myntra designs"
+  ]
+ },
+ {
+  "key": "ajio",
+  "name": "AJIO",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "ajio"
+  ]
+ },
+ {
+  "key": "meesho",
+  "name": "Meesho",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "meesho",
+   "fashnear technologies"
+  ]
+ },
+ {
+  "key": "nykaa",
+  "name": "Nykaa",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "nykaa",
+   "fsn e commerce"
+  ]
+ },
+ {
+  "key": "tatacliq",
+  "name": "Tata CLiQ",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "tata cliq",
+   "tatacliq"
+  ]
+ },
+ {
+  "key": "snapdeal",
+  "name": "Snapdeal",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "snapdeal"
+  ]
+ },
+ {
+  "key": "decathlon",
+  "name": "Decathlon",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "decathlon"
+  ]
+ },
+ {
+  "key": "ikea",
+  "name": "IKEA",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "ikea"
+  ]
+ },
+ {
+  "key": "croma",
+  "name": "Croma",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "croma",
+   "infiniti retail"
+  ]
+ },
+ {
+  "key": "reliancedigital",
+  "name": "Reliance Digital",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "reliance digital"
+  ]
+ },
+ {
+  "key": "vijaysales",
+  "name": "Vijay Sales",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "vijay sales"
+  ]
+ },
+ {
+  "key": "lifestyle",
+  "name": "Lifestyle",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "lifestyle stores",
+   "lifestyle international"
+  ]
+ },
+ {
+  "key": "westside",
+  "name": "Westside",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "westside",
+   "trent ltd",
+   "trent limited"
+  ]
+ },
+ {
+  "key": "zara",
+  "name": "Zara",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "zara"
+  ]
+ },
+ {
+  "key": "uniqlo",
+  "name": "Uniqlo",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "uniqlo"
+  ]
+ },
+ {
+  "key": "pantaloons",
+  "name": "Pantaloons",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "pantaloons"
+  ]
+ },
+ {
+  "key": "maxfashion",
+  "name": "Max Fashion",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "max fashion",
+   "max retail"
+  ]
+ },
+ {
+  "key": "shoppersstop",
+  "name": "Shoppers Stop",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "shoppers stop"
+  ]
+ },
+ {
+  "key": "lenskart",
+  "name": "Lenskart",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "lenskart"
+  ]
+ },
+ {
+  "key": "firstcry",
+  "name": "FirstCry",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "firstcry",
+   "first cry"
+  ]
+ },
+ {
+  "key": "purplle",
+  "name": "Purplle",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "purplle"
+  ]
+ },
+ {
+  "key": "crossword",
+  "name": "Crossword",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "crossword bookstore",
+   "crossword"
+  ]
+ },
+ {
+  "key": "boat",
+  "name": "boAt",
+  "type": "merchant",
+  "category": "shopping",
+  "patterns": [
+   "boat lifestyle",
+   "imagine marketing"
+  ]
+ },
+ {
+  "key": "netflix",
+  "name": "Netflix",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "netflix",
+   "netflix com"
+  ]
+ },
+ {
+  "key": "amazonprime",
+  "name": "Amazon Prime",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "amazon prime",
+   "prime video",
+   "primevideo",
+   "amazon video"
+  ]
+ },
+ {
+  "key": "hotstar",
+  "name": "JioHotstar",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "hotstar",
+   "disney hotstar",
+   "jiohotstar",
+   "novi digital"
+  ]
+ },
+ {
+  "key": "jiocinema",
+  "name": "JioCinema",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "jiocinema",
+   "jio cinema"
+  ]
+ },
+ {
+  "key": "spotify",
+  "name": "Spotify",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "spotify"
+  ]
+ },
+ {
+  "key": "youtube",
+  "name": "YouTube Premium",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "youtube",
+   "youtube premium",
+   "google youtube",
+   "youtubepremium"
+  ]
+ },
+ {
+  "key": "bookmyshow",
+  "name": "BookMyShow",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "bookmyshow",
+   "book my show",
+   "bigtree entertainment"
+  ]
+ },
+ {
+  "key": "pvrinox",
+  "name": "PVR INOX",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "pvr",
+   "pvr inox",
+   "inox",
+   "pvr cinemas"
+  ]
+ },
+ {
+  "key": "sonyliv",
+  "name": "SonyLIV",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "sonyliv",
+   "sony liv"
+  ]
+ },
+ {
+  "key": "zee5",
+  "name": "ZEE5",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "zee5"
+  ]
+ },
+ {
+  "key": "appleservices",
+  "name": "Apple Services",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "apple com bill",
+   "itunes",
+   "apple services",
+   "apple media services"
+  ]
+ },
+ {
+  "key": "gaana",
+  "name": "Gaana",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "gaana"
+  ]
+ },
+ {
+  "key": "audible",
+  "name": "Audible",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "audible"
+  ]
+ },
+ {
+  "key": "steam",
+  "name": "Steam",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "steam games",
+   "steampowered",
+   "valve"
+  ]
+ },
+ {
+  "key": "playstation",
+  "name": "PlayStation",
+  "type": "merchant",
+  "category": "entertainment",
+  "patterns": [
+   "playstation",
+   "sony interactive"
+  ]
+ },
+ {
+  "key": "uber",
+  "name": "Uber",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "uber",
+   "uber india",
+   "uber trip",
+   "uber rides"
+  ]
+ },
+ {
+  "key": "ola",
+  "name": "Ola",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "ola",
+   "olacabs",
+   "ola cabs",
+   "ani technologies"
+  ]
+ },
+ {
+  "key": "rapido",
+  "name": "Rapido",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "rapido",
+   "roppen transportation"
+  ]
+ },
+ {
+  "key": "nammayatri",
+  "name": "Namma Yatri",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "namma yatri",
+   "nammayatri"
+  ]
+ },
+ {
+  "key": "blusmart",
+  "name": "BluSmart",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "blusmart"
+  ]
+ },
+ {
+  "key": "yulu",
+  "name": "Yulu",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "yulu"
+  ]
+ },
+ {
+  "key": "metro",
+  "name": "Metro Rail",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "delhi metro",
+   "dmrc",
+   "bmrcl",
+   "namma metro",
+   "mmrcl",
+   "mumbai metro",
+   "metro rail",
+   "chennai metro",
+   "hyderabad metro"
+  ]
+ },
+ {
+  "key": "indianoil",
+  "name": "Indian Oil",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "indian oil",
+   "iocl"
+  ]
+ },
+ {
+  "key": "hpcl",
+  "name": "HP Petrol",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "hpcl",
+   "hindustan petroleum"
+  ]
+ },
+ {
+  "key": "bpcl",
+  "name": "Bharat Petroleum",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "bpcl",
+   "bharat petroleum"
+  ]
+ },
+ {
+  "key": "shell",
+  "name": "Shell",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "shell india",
+   "shell petrol"
+  ]
+ },
+ {
+  "key": "fastag",
+  "name": "FASTag",
+  "type": "merchant",
+  "category": "transport",
+  "patterns": [
+   "fastag",
+   "netc fastag"
+  ]
+ },
+ {
+  "key": "makemytrip",
+  "name": "MakeMyTrip",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "makemytrip",
+   "make my trip",
+   "mmt india"
+  ]
+ },
+ {
+  "key": "goibibo",
+  "name": "Goibibo",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "goibibo"
+  ]
+ },
+ {
+  "key": "cleartrip",
+  "name": "Cleartrip",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "cleartrip"
+  ]
+ },
+ {
+  "key": "yatra",
+  "name": "Yatra",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "yatra"
+  ]
+ },
+ {
+  "key": "easemytrip",
+  "name": "EaseMyTrip",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "easemytrip",
+   "ease my trip"
+  ]
+ },
+ {
+  "key": "ixigo",
+  "name": "ixigo",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "ixigo"
+  ]
+ },
+ {
+  "key": "irctc",
+  "name": "IRCTC",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "irctc"
+  ]
+ },
+ {
+  "key": "redbus",
+  "name": "redBus",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "redbus",
+   "red bus"
+  ]
+ },
+ {
+  "key": "indigo",
+  "name": "IndiGo",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "indigo",
+   "interglobe aviation"
+  ]
+ },
+ {
+  "key": "airindia",
+  "name": "Air India",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "air india"
+  ]
+ },
+ {
+  "key": "spicejet",
+  "name": "SpiceJet",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "spicejet"
+  ]
+ },
+ {
+  "key": "akasa",
+  "name": "Akasa Air",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "akasa air",
+   "akasa"
+  ]
+ },
+ {
+  "key": "airbnb",
+  "name": "Airbnb",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "airbnb"
+  ]
+ },
+ {
+  "key": "oyo",
+  "name": "OYO",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "oyo",
+   "oravel stays"
+  ]
+ },
+ {
+  "key": "booking",
+  "name": "Booking.com",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "booking com"
+  ]
+ },
+ {
+  "key": "agoda",
+  "name": "Agoda",
+  "type": "merchant",
+  "category": "travel",
+  "patterns": [
+   "agoda"
+  ]
+ },
+ {
+  "key": "airtel",
+  "name": "Airtel",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "airtel",
+   "bharti airtel"
+  ]
+ },
+ {
+  "key": "jio",
+  "name": "Jio",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "jio",
+   "reliance jio",
+   "jio prepaid",
+   "jio postpaid"
+  ]
+ },
+ {
+  "key": "vi",
+  "name": "Vi",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "vodafone idea",
+   "vodafone",
+   "vi postpaid",
+   "vi prepaid"
+  ]
+ },
+ {
+  "key": "bsnl",
+  "name": "BSNL",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "bsnl"
+  ]
+ },
+ {
+  "key": "actfibernet",
+  "name": "ACT Fibernet",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "act fibernet",
+   "atria convergence"
+  ]
+ },
+ {
+  "key": "tataplay",
+  "name": "Tata Play",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "tata play",
+   "tata sky"
+  ]
+ },
+ {
+  "key": "dishtv",
+  "name": "Dish TV",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "dish tv",
+   "dishtv"
+  ]
+ },
+ {
+  "key": "bescom",
+  "name": "BESCOM",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "bescom"
+  ]
+ },
+ {
+  "key": "tatapower",
+  "name": "Tata Power",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "tata power"
+  ]
+ },
+ {
+  "key": "adanielectricity",
+  "name": "Adani Electricity",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "adani electricity"
+  ]
+ },
+ {
+  "key": "msedcl",
+  "name": "MSEDCL",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "msedcl",
+   "mahadiscom"
+  ]
+ },
+ {
+  "key": "tangedco",
+  "name": "TANGEDCO",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "tneb",
+   "tangedco"
+  ]
+ },
+ {
+  "key": "bses",
+  "name": "BSES",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "bses"
+  ]
+ },
+ {
+  "key": "lic",
+  "name": "LIC",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "lic of india",
+   "life insurance corporation",
+   "licindia"
+  ]
+ },
+ {
+  "key": "hdfclife",
+  "name": "HDFC Life",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "hdfc life"
+  ]
+ },
+ {
+  "key": "iciciprulife",
+  "name": "ICICI Prudential Life",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "icici prudential",
+   "icici pru"
+  ]
+ },
+ {
+  "key": "policybazaar",
+  "name": "Policybazaar",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "policybazaar",
+   "policy bazaar"
+  ]
+ },
+ {
+  "key": "acko",
+  "name": "ACKO",
+  "type": "merchant",
+  "category": "bills",
+  "patterns": [
+   "acko"
+  ]
+ },
+ {
+  "key": "cred",
+  "name": "CRED",
+  "type": "merchant",
+  "category": "transfers",
+  "patterns": [
+   "cred",
+   "dreamplug"
+  ]
+ },
+ {
+  "key": "apollo",
+  "name": "Apollo",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "apollo pharmacy",
+   "apollo hospital",
+   "apollo 24 7",
+   "apollo health"
+  ]
+ },
+ {
+  "key": "pharmeasy",
+  "name": "PharmEasy",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "pharmeasy"
+  ]
+ },
+ {
+  "key": "netmeds",
+  "name": "Netmeds",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "netmeds"
+  ]
+ },
+ {
+  "key": "tata1mg",
+  "name": "Tata 1mg",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "1mg",
+   "tata 1mg"
+  ]
+ },
+ {
+  "key": "medplus",
+  "name": "MedPlus",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "medplus"
+  ]
+ },
+ {
+  "key": "practo",
+  "name": "Practo",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "practo"
+  ]
+ },
+ {
+  "key": "cultfit",
+  "name": "cult.fit",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "cult fit",
+   "cultfit",
+   "curefit",
+   "cult fitness"
+  ]
+ },
+ {
+  "key": "healthkart",
+  "name": "HealthKart",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "healthkart"
+  ]
+ },
+ {
+  "key": "fortis",
+  "name": "Fortis",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "fortis"
+  ]
+ },
+ {
+  "key": "manipalhospitals",
+  "name": "Manipal Hospitals",
+  "type": "merchant",
+  "category": "health",
+  "patterns": [
+   "manipal hospital",
+   "manipal hospitals"
+  ]
+ },
+ {
+  "key": "udemy",
+  "name": "Udemy",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "udemy"
+  ]
+ },
+ {
+  "key": "coursera",
+  "name": "Coursera",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "coursera"
+  ]
+ },
+ {
+  "key": "byjus",
+  "name": "BYJU'S",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "byju",
+   "byjus",
+   "think and learn"
+  ]
+ },
+ {
+  "key": "unacademy",
+  "name": "Unacademy",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "unacademy",
+   "sorting hat"
+  ]
+ },
+ {
+  "key": "upgrad",
+  "name": "upGrad",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "upgrad"
+  ]
+ },
+ {
+  "key": "vedantu",
+  "name": "Vedantu",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "vedantu"
+  ]
+ },
+ {
+  "key": "physicswallah",
+  "name": "Physics Wallah",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "physics wallah",
+   "physicswallah"
+  ]
+ },
+ {
+  "key": "duolingo",
+  "name": "Duolingo",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "duolingo"
+  ]
+ },
+ {
+  "key": "chegg",
+  "name": "Chegg",
+  "type": "merchant",
+  "category": "education",
+  "patterns": [
+   "chegg"
+  ]
+ },
+ {
+  "key": "razorpay",
+  "name": "Razorpay",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "razorpay",
+   "rzp"
+  ]
+ },
+ {
+  "key": "payu",
+  "name": "PayU",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "payu",
+   "payu payments"
+  ]
+ },
+ {
+  "key": "cashfree",
+  "name": "Cashfree",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "cashfree"
+  ]
+ },
+ {
+  "key": "billdesk",
+  "name": "BillDesk",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "billdesk"
+  ]
+ },
+ {
+  "key": "ccavenue",
+  "name": "CCAvenue",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "ccavenue",
+   "avenues india"
+  ]
+ },
+ {
+  "key": "juspay",
+  "name": "Juspay",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "juspay"
+  ]
+ },
+ {
+  "key": "pinelabs",
+  "name": "Pine Labs",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "pine labs",
+   "pinelabs"
+  ]
+ },
+ {
+  "key": "paytm",
+  "name": "Paytm",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "paytm",
+   "one97",
+   "paytmqr",
+   "paytm payments"
+  ]
+ },
+ {
+  "key": "phonepe",
+  "name": "PhonePe",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "phonepe",
+   "phone pe"
+  ]
+ },
+ {
+  "key": "gpay",
+  "name": "Google Pay",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "google pay",
+   "gpay",
+   "googlepay"
+  ]
+ },
+ {
+  "key": "bharatpe",
+  "name": "BharatPe",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "bharatpe",
+   "bharat pe"
+  ]
+ },
+ {
+  "key": "mobikwik",
+  "name": "MobiKwik",
+  "type": "gateway",
+  "category": null,
+  "patterns": [
+   "mobikwik"
+  ]
+ }
+]

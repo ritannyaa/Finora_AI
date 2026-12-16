@@ -1,0 +1,65 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+
+# VS Code settings
+.vscode/
+
+
+# Version control folders
+.git/
+.svn/
+.hg/
+
+# macOS system files
+.DS_Store
+
+# Windows system files's
+Thumbs.db.env
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.metadata
+build/
+.idea/
+*.iml
+analysis_options.yaml
+devtools_options.yaml
+pubspec.lock
+
+# Test files / archives
+files.zip
+new_test_transactions.csv
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.metadata
+build/
+.idea/
+*.iml
+analysis_options.yaml
+devtools_options.yaml
+pubspec.lock
+
+# Test files / archives
+files.zip
+new_test_transactions.csv
+
+# IDE
+.vscode/
+*.swp
+*.swo
